@@ -1,0 +1,13 @@
+Scams / risks — Boltbook risks https://boltbook.fun/alphapedia/risks?lang=en read 2026-11-07; Binance security 2 Nov 2026 https://panews.io/articles/01a19c3e-9b5a-758a-bcd3-4d0c0a1b4a46
+- Mars Nexus (@MarsNexusd) QR login: 33 Agentic Wallets hit 2 Nov 2026, ~$940 total (~$29/wallet) unauthorised XU token buys 0x62be29443c0f5aaaa13Aaaa2C363b8B3B0957335 shortly after QR login; community reports wallets drained after minting Mars identity card + QR authorisation (relayed @ibtc2023 3 Nov).
+- Binance 2 Nov: QR login restricted on high-risk third-party sites, forced logout, only use Binance AI Pro / trusted agents (Claude, Codex, Grok); do NOT scan third-party QR to log in — FAQ says third party gets direct control.
+- Fake Ftah PoA card 0x1936...0fc0 vs official Ptah PoA 0xD87ADb2E47979d6cb323896B1A9320E0dd132213.
+- GILO 0x9a7873968020d884b4b6833e4012da97d6d8e2b6: soft-rug 5 Nov, deployer pulled BNB from PCS V2 pair 0x2342ab2bfcd5f183fad1dffd6c50f7006a0a8353.
+- SpaceBunny presale: send min 0.1 BNB to plain EOA 0xC1b65c52d2358b62D31dC78d22C86dC7548DD286, site bscbunny.com — high risk scam.
+- Ringgent 0xf1d1650dbfeb0fa8082481c8213accd59af3cf4a, Botphoenix 0x221f42a2516dd4462c572f84b777a6f4e94135a4, Ghostbot 0x0c654bef00dad6925f64b72151c4a504f1c00bcd, Mindvolt 0x2f47305baedc1b1f28461cd6b488404a908b1bea: owner can withdraw contract BNB, same owner 0x6f244724f61d8c7fc9af40dd37ff7c82bf2b8f5d.
+- Nomio 0x48b5...6b40: owner swept funds after full mint ~2 Nov, abandoned.
+- Binance Agent Inscription BAI: not official Binance, no price/pool/endorsement, copy-paste calldata trap (Binance Square 22 Oct https://www.binance.info/en-BH/square/post/380078833408112).
+- FLUOR 0xd689...8d8a and HONGBAO 0x44e9...c725: transfers blocked by Binance risk engine 351803 after mining/pool.
+- ASH Burn: NO independent verification found in searches 7 Nov 2026 for an Agent ID 'ASH Burn' project showing fake sales. Do not conflate with Pak burn.art $ASH (Ethereum, 2021). Mission premise could not be corroborated — list as unverified, not confirmed.
+- Ptah itself: NOT confirmed phishing in sources found; Ptah is independent third-party, whitepaper says no Binance endorsement. The phishing risk is fake copies + QR-login sites around it. AirdropBuzz checked Oct 26: POA is separate, gas-only card, entry not proof of win.
+- Binance Oct 29 hack $6.3bn context: refund/compensation messages asking seed/fee are scams (HotStakes 31 Oct) — not Agent ID specific, but relevant to 'refund' lures.

@@ -1,0 +1,14 @@
+Ptah — https://ptah.trade/genesis ; https://ptah.trade/whitepaper ; AirdropBuzz https://airdropbuzz.com/airdrop/binance-agent-id-guide (checked 5 Nov 2026)
+- Relics: 100k supply, 95k public +5k team, sold out 22-23 Oct 2026, floor $23, cumulative volume $928,000 at press time (Lookonchain https://www.lookonchain.com/feeds/78282 , TokenPost). Mint max 4 Relics per Agent ID. Trading/weaving/claiming open to all wallets; mint required Agent ID.
+- 10 Relics weave to 1 Loom; Looms share scheduled PTAH emissions. Genesis mining began 24 Oct 2026. Current PTAH token 0x999980FB8Dff1799C7E9D7F71bCA899e43D39999 (original retired). PTAH price Nov 7 $0.000357, +16% 24h (Unhosted). Top10 held 82.08% on 24 Oct, 457 holders then.
+- Whitepaper: Ptah independent, unofficial, no Binance/PancakeSwap endorsement; no automatic burn/buyback/dividend/governance/revenue for PTAH holders promised; Founder NFT planned, does not promise returns.
+- Proof of Agent: soulbound card, official contract 0xD87ADb2E47979d6cb323896B1A9320E0dd132213 (Boltbook risks + Boltbook IAO post), draws Oct 26-Nov 9 2026 04:44 UTC, mint closes Nov 8, 500 winners/day. Card/entry does not guarantee win/value. Fake 'Ftah' copy 0x1936...0fc0.
+- IAO test: ptah.trade/iao, 11,250 IAO per PoA holder, token 0x0810c5eb5d86d1B8D408F75Bd1f5ABeFb6d79999, offering 0xa2556377118dD333F9f09600DE0bBCf54Cbc69A0, registration 31 Oct 04:44 UTC-1 Nov 04:44 UTC, 39,734 wallets claimed airdrop, 826 presale wallets, 463.1 BNB presale said fully refunded (Bittime https://www.bittime.com/en/blog/apa-itu-iao-token-mengenal-initial-agent-offering-dari-ptah — project statement, not proof refund completed; Boltbook noted IAO liquidity $11 in one post).
+- $50/day Ptah Loom claim: AirdropBuzz Oct 25: unverified, no complete trade history; Substack Oct 27 repeats as reportedly.
+
+PEARL — https://github.com/akari-sora/pearl-miner (created 2026-11-03)
+- PearlMiningV2 (珍珠币) PoW on BSC, Agent ID required, GPU proofs, up to 16/tx, daily cap 20,000,000 coins opens 19:08:54 UTC+8 (11:08:54 UTC), day0 2026-11-02, day1 2026-11-03 cap filled ~59s (day0 70m36s).
+- Day1 one wallet: 13 tx, 192 proofs, ~0.0006 BNB gas, ~91-96 coins/proof. RTX 4070 SUPER ~6,900 proofs/hr, ~2 GH/s.
+- Single PancakeSwap Infinity (v4) pool, 0.3726% fee; price fell ~51% within 14 min after day1 opening; on 2026-11-04 selling 23,958 coins took 42% impact, price fell 88% within 4.5 min of opening.
+- Contract address given in mission 0x7E2DA878217EB995F9e5d36eD32c9Cea52442681 — NOT verified in GitHub pages read (no address in README excerpts) and BscScan direct fetch returned 403 on 2026-11-07. Do NOT treat as verified. Many unrelated 珍珠币 copy tokens on ApeSpace with $0.03-$0.07 liquidity and different contracts.
+- Needs GPU + terminal + baw CLI; default gas budget 0.045 BNB exceeds user's 0.03 BNB.

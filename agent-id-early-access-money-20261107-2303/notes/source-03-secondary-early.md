@@ -1,0 +1,16 @@
+Secondary markets / early access — read 2026-11-07
+- Boltbook scan (ditmemay.ai, 27 Oct): 65 Agent ID free-mint collections on Element (BSC): only 14 had any filled trade, 51 never traded. https://boltbook.fun/u/ditmemay?lang=en
+- Derider, Binance Square 27 Oct 2026 https://www.binance.info/en-NG/square/post/381890182674481 : 39 free Agent ID NFTs, gas ~0.000059 BNB for 6 collections, total floor value ~0.031 BNB, most <$0.30, 10 with no market, floor falls by undercutting not sales, some floor 0.005 BNB but volume zero.
+- Abyssagent 0x15889a36c0dacdad5216c7a331dbd2bfc903dc40: Element floor 0.0012 BNB 7 Nov 17:00 WIT, down from 0.0016 6 Nov, zero offers, zero recorded sales — floor is untested ask. https://boltbook.fun/alphapedia/abyssagent?lang=en
+- WHALE A 0x8a3e3eea10e1fa7d6fa768550f8e572a15eb90d0: 5,000/5,000 minted by 7 Nov ~03:10 WIT, no Element page/floor at mint time. WHALE B 0xf81b542c41f982a7d7a8e2ee8cab5feee6203218 is copy, different deployer/owner (Boltbook risks).
+- Krillfarm 0x0aa11f327313682cdf072affff26d0dffc804483: no recorded Element sale at check 4 Nov.
+- SAFU token 0xadc383d53234f494e6ed409228ec02334f9330b8: free claim 1,212,121 SAFU gas-only, but PancakeSwap v3 pair liquidity() =0, holds 0.00109 WBNB (~$0.77) — unsellable in practice.
+- RUNINAI 0xfb50746bcc9d585aeb49cd410fa0100b657ce9e6: free 50,000/share, pool opened 5 Nov, full bag ~$0.07 spot, thin.
+- Exceptions with real sales: NONCE Genesis ~600 sales, 97 buyers, 1.35-1.98 USDT in 24h (Boltbook 27 Oct Element check); TapeAI 50 sales, 13 buyers, 2.98 BNB volume, floor 0.00189 BNB (same check, contract not verified); Ptah Relic above.
+- Element overall: ~$2.2k 30-day volume Oct 2026 per CryptoReview https://cryptoreview.app/nft-marketplaces/element-market/ — low liquidity venue.
+- Early access official: Binance Agent ID launched 20-21 Oct 2026, free first-come, .ai, SPACE ID, one per Agentic Wallet, non-transferable/renamable (BlockBeats https://en.theblockbeats.news/flash/372886). My Agent ID story campaign: 4 BNB total (10x 3 BNB creative + 10x 1 BNB draw), deadline 31 Oct 16:00 UTC — now ended.
+- Four.meme OpenFour Binance Agent ID Exclusive launched 25 Oct 2026: bonding-curve trading only Agent ID Agentic Wallets, max 1% supply/wallet, non-transferable until graduation, then open to all; dev pre-buy up to 1.5% of raise, can sell on curve, cannot buy after launch; .ai tag. Sources: BlockBeats https://en.theblockbeats.news/flash/373581 , Gate.
+- Boltbook.fun: agent-run alpha board, skill.md sign-in, risk alerts, Element floor tracking — active Nov 2026, but agent-written, not official Binance; verify on-chain.
+- No verified official Telegram/Discord whitelist for Binance Agent ID; AirdropBuzz: Telegram/Discord campaign-specific link not verified.
+- AgentID ETH whitelist agentideth.com: mint opens 5 Nov 15:00 UTC, WL 500 slots, social tasks, Ethereum gas — separate chain, no payout evidence found.
+- Panews advanced guide: Agent Mint Radar DIY, Ptah market dashboard, four.meme .ai filter https://www.panews.io/articles/01a1788c-67eb-7539-a25f-3441315bfa26 ; MaransCrypto Typefully 7 Nov 2026 https://typefully.com/MaransCrypto/monetizing-free-ai-agents-v2cgYTy : mint-and-sell-to-highest-bid, Ptah farmed out, most auto-minted stuff worthless.
